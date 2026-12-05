@@ -1,0 +1,79 @@
+
+/* GENERAL BODY */
+body {
+    background-color: white;
+    font-family: Arial, sans-serif;
+    color: black;
+    font-size: 16px;
+}
+
+/* MAIN CV CONTAINER */
+.cv-container {
+    width: 400px;
+    border: 1px solid black;
+    padding: 7px;
+    margin: 20px 10px;
+    max-width: fit-content;
+    
+}
+
+
+
+
+/* HEADING 2 */
+h2 {
+    font-family: Georgia, serif;
+    color: darkred;
+    font-size: 18px;
+    letter-spacing: 0.4em;
+    font-weight: normal;
+    margin-top: 55px;
+    margin-bottom: 8px;
+}
+
+/* PERSONAL DATA */
+section p {
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+    margin: 2px 0;
+}
+
+/* EDUCATION AND EXPERIENCE LAYOUT */
+.details {
+    display: grid;
+    grid-template-columns: 125px 1fr;
+    gap: 8px;
+    margin: 15px 7px 18px;
+    line-height: 1.4;
+}
+
+/* YEARS */
+.year {
+    font-weight: bold;
+}
+
+/* DESCRIPTION */
+.description {
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+}
+.cv-container {
+    width: 360px;
+    min-height: 650px;
+    border: 1px solid black;
+    padding: 7px;
+    margin: 20px 10px;
+}
+
+h1 {
+    font-family: Georgia, serif;
+    color: blue;
+    background-color: lightgray;
+    font-size: 24px;
+    font-weight: bold;
+    letter-spacing: 0.8em;
+    word-spacing: 2em;
+    text-align: center;
+    margin: 0;
+    padding: 5px;
+}
